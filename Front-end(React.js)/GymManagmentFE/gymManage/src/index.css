@@ -1,0 +1,195 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('./assets/unnamed.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  opacity: 0.75;
+}
+
+.nav {
+  border: 1px solid black;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.headnav {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.imgnav {
+  width: 40px;
+  height: 40px;
+}
+
+.imgnav:hover {
+  transform: rotate(20deg);
+}
+
+.navul {
+  list-style-type: none;
+  gap: 20px;
+}
+
+.bottomnav {
+  margin-top: 10px;
+  margin-right: 100px;
+  gap: 300px;
+}
+
+.btnnav:hover,
+.btnnav2:hover {
+  transform: scale(1.1);
+}
+
+.bodyshape {
+  justify-content: space-evenly;
+  margin-top: 150px;
+}
+
+.shapeAdd,
+.shapeView,
+.shapeRenew {
+  height: 300px;
+  width: 400px;
+  text-align: center;
+  border-style: none;
+  border-radius: 30px;
+  background-color: black;
+}
+
+.shapeAdd,
+.shapeView,
+.shapeRenew h1 {
+  padding: 100px;
+}
+
+.shapeAdd:hover,
+.shapeView:hover,
+.shapeRenew:hover {
+  background-color: black;
+  scale: 1.1;
+}
+
+.viewList {
+  list-style: none;
+  width: 90%;
+  margin: 20px auto;
+  padding: 0;
+}
+
+.viewList li {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+  color: gold;
+  border: none;
+  border-radius: 12px;
+  margin: 15px auto;
+  padding: 20px 15px;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+/* Renew Members */
+
+.renewList {
+  list-style: none;
+  width: 95%;
+  margin: 20px auto;
+  padding: 0;
+}
+
+.renewList .memberHeader,
+.renewList .memberRow {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-evenly;
+  font-weight: bold;
+  color: gold;
+  border: none;
+  border-radius: 12px;
+  margin: 15px 0;
+  padding: 20px 15px;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.renewList .memberHeader span,
+.renewList .memberRow > span {
+  flex: 1;
+}
+
+.renewList .memberActions {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.renewList .upview:hover,
+.renewList .delview:hover {
+  transform: scale(1.1);
+}
+
+.addForm {
+  padding: 30px;
+  font-weight: bold;
+  color: gold;
+  border: 1px solid black;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.addForm1 input {
+  display: block;
+  background-color: black;
+  border: 1px solid gold;
+  color: gold;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.addForm1 input::placeholder {
+  color: gold;
+}
+
+.addForm button {
+  margin-top: 10px;
+}
+
+.addForm button:hover {
+  scale: 1.1;
+}
+
+.addHead {
+  text-align: center;
+  background-color: black;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.addForm1 input:hover,
+.addForm1 input:hover::placeholder {
+  border-color: red;
+  color: red;
+}
+
+.addForm1 input:focus {
+  scale: 1.1;
+  background-color: gold;
+  color: black;
+  border: none;
+}
+
+.addForm1 input:focus::placeholder {
+  color: black;
+}
